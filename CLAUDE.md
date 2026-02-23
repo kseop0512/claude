@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a new project. Update this section with project description when code is added.
+This is a new project initialized with Claude Code.
 
 ## Build and Development Commands
 
