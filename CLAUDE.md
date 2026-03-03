@@ -17,3 +17,7 @@ This is a new project initialized with Claude Code.
 ## Architecture
 
 <!-- Document high-level architecture here when the codebase grows -->
+
+## Notes
+
+- Project initialized on 2026-03-03
